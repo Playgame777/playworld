@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import AccountMenu from "../components/AccountMenu";
 import GameCover from "../components/GameCover";
 import { categories, games, type Game } from "../lib/games";
 
@@ -82,6 +83,7 @@ export default function Home() {
             <button className={onlyFav ? "active" : ""} onClick={() => go(true)}>Favoritos ({favs.length})</button>
           </nav>
           <input type="search" placeholder="Buscar jogos" aria-label="Buscar jogos" value={query} onChange={(e) => setQuery(e.target.value)} />
+          <AccountMenu />
         </div>
       </header>
 
