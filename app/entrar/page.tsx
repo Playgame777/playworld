@@ -75,6 +75,7 @@ export default function Entrar() {
             <input type="password" autoComplete={signup ? "new-password" : "current-password"} required minLength={signup ? 8 : undefined} value={password} onChange={(e) => setPassword(e.target.value)} />
           </label>
           {signup && <small>Use pelo menos 8 caracteres.</small>}
+          {!signup && <Link className="auth-link" href="/recuperar-senha">Esqueci minha senha?</Link>}
           {message && <p className="auth-msg" role="status">{message}</p>}
           <button className="primary" disabled={busy}>
             {busy ? "Aguarde..." : signup ? "Cadastrar" : "Entrar"}
